@@ -1,4 +1,4 @@
-> This repository contains a project overview and requirements.txt. Policy data, indexes, runtime data, and setup scripts are not included. The setup instructions below describe the full local project and may not work with this excerpt.
+> This repository contains a project overview, app source, and requirements.txt. Policy data, indexes, runtime data, and setup scripts are not included. The setup instructions below describe the full local project and may not work with this excerpt.
 
 # Customer Support AI (policy-grounded assistant)
 
